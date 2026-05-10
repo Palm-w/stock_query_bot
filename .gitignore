@@ -1,0 +1,8 @@
+watchlists.sqlite3
+*.sqlite3-journal
+.venv/
+__pycache__/
+*.pyc
+.env
+.idea/
+.vs/
